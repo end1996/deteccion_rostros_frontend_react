@@ -1,0 +1,94 @@
+/* src/App.module.css */
+/* Los nombres aquí son locales y se importan como 'styles' en App.tsx */
+
+body {
+  background-color: #282c34;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+.AppHeader {
+  text-align: center;
+  padding: 20px;
+}
+
+.container {
+  display: flex;
+  flex-direction: row;
+  gap: 30px;
+  padding: 20px;
+}
+
+.webcamContainer,
+.resultsContainer {
+  flex: 1;
+  background-color: #3a3f4a;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.webcam {
+  border-radius: 8px;
+  width: 100%;
+}
+
+.scanButton {
+  margin-top: 15px;
+  width: 100%;
+  padding: 12px;
+  font-size: 16px;
+  font-weight: bold;
+  background-color: #61dafb;
+  color: #282c34;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.scanButton:hover:not(:disabled) {
+  background-color: #4fa8c4;
+}
+
+.scanButton:disabled {
+  background-color: #555;
+  cursor: not-allowed;
+}
+
+.resultsContainer {
+  min-height: 480px; /* Ajusta según el tamaño de tu webcam */
+}
+
+.userData {
+  text-align: left;
+}
+
+.errorMsg {
+  color: #ff6b6b;
+  font-weight: bold;
+}
+
+/* --- Estilos para los Estados de Trámite --- */
+.estado {
+  margin-left: 10px;
+  padding: 3px 8px;
+  border-radius: 4px;
+  font-weight: bold;
+  color: #222;
+}
+
+.aprobado {
+  background-color: #2ecc71;
+}
+.pendiente {
+  background-color: #f1c40f;
+}
+.en_revision {
+  /* Nombre de clase seguro para CSS */
+  background-color: #3498db;
+  color: white;
+}
+.rechazado {
+  background-color: #e74c3c;
+  color: white;
+}
