@@ -54,12 +54,15 @@ export const Results = ({ data, error, isLoading }: ResultsProps) => {
             <ul>
               {data.tramites.map((t) => (
                 <li key={t.id}>
+                  <div className="resultsItem">
                   <strong>{t.nombre_tramite}:</strong>
-                  <span
-                    className={`${"estado"} ${getEstadoClassName(t.estado)}`}
-                  >
-                    {t.estado}
-                  </span>
+                  
+                    <span
+                      className={`${"estado"} ${getEstadoClassName(t.estado)}`}
+                    >
+                      {t.estado}
+                    </span>
+                  </div>
                 </li>
               ))}
             </ul>

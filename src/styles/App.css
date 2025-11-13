@@ -56,6 +56,12 @@ body {
   min-height: 480px; /* Ajusta según el tamaño de tu webcam */
 }
 
+.resultsItem {
+  display: flex;
+  flex-direction: row;
+  padding: 5px;
+}
+
 .userData {
   text-align: left;
 }
