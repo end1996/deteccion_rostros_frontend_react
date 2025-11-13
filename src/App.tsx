@@ -1,34 +1,11 @@
-// src/App.tsx
 import { useState, useRef } from 'react';
 import Webcam from 'react-webcam';
 import axios from 'axios';
-import styles from './App.module.css'; // Importando estilos como módulos
+import styles from './App.module.css';
+import type { UserDataResponse } from './types/useDataResponse';
+import type { EstadoTramite } from './types/tramite';
 
-// --- Definición de Tipos (Buena práctica) ---
-
-interface Usuario {
-  id: number;
-  nombre_completo: string;
-}
-
-// Usamos un tipo de unión para los estados, esto es tipado estricto
-type EstadoTramite = 'Aprobado' | 'Pendiente' | 'En Revisión' | 'Rechazado';
-
-interface Tramite {
-  id: number;
-  usuario_id: number;
-  nombre_tramite: string;
-  estado: EstadoTramite; // Usamos el tipo estricto
-}
-
-// Esta es la forma de la respuesta de nuestra API de Flask
-interface UserDataResponse {
-  usuario: Usuario;
-  tramites: Tramite[];
-  imagen_detectada: string;
-}
-
-// --- Función Helper (sin cambios) ---
+// --- Función Helper ---
 function dataURLtoBlob(dataurl: string): Blob {
   // El código de esta función es el mismo de la respuesta anterior
   // ... (Divide, atob, etc.)
